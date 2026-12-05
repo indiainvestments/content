@@ -36,6 +36,7 @@ In India, there are many screeners available to you for free. Some of these scre
 * [Tickertape](https://www.tickertape.in/) has a friendly interface for beginners, and explains relevance of figures presented in financial data. However, this is a double-edged sword, a screener's commentary on figures can eliminate its neutrality as a tool, and induce bias.
 * [Screener](https://www.screener.in/)'s interface/feature set is **mostly** neutral and thus doesn't introduce a lot of bias. The screening itself is more flexible/comprehensive than most other screeners (maybe barring Tijori), and allows exporting financial data to an excel sheet (you can customize the sheet's template!). However, the interface can be slightly overwhelming for beginners, and some data that is freely available in annual reports, or other screeners is behind a paywall.
 * [Trendlyne](https://trendlyne.com/stock-screeners/) aggregates research reports for a company, and you can usually find audio files of conference calls held by a company about a day after being conducted. However, the actual screening is limiting, and the interface is not the most intuitive of the bunch.
+* [MarketDeck](https://marketdeck.in/screener/) is a newer free screener. Every ratio on a company page shows the filing line it was calculated from, which makes it easier to verify the numbers yourself, and you can write your own screening formula. However, it is new, its coverage of smaller companies is still growing, and it has a much shorter track record than the others here.
 
 ## Screener.in
 
