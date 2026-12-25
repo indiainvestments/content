@@ -5,7 +5,7 @@ weight: 132
 rotClass: slow-drift
 aliases:
   - "/faqs/i-cannot-send-messages-to-stocks-fundamentals-channel-on-discord.-why"
-lastReviewed: 2021-06-12
+lastReviewed: 2026-12-25
 ---
 # I'm unable to post in the fundamental-analysis channel on Discord. Why?
 
