@@ -1,30 +1,31 @@
 ---
-title: "I'm unable to send messages to stocks-fundamentals channel on Discord. Why?"
-description: "This is done to cull low-effort speculative queries on stocks. Share your thesis in the popular channels. You'd be able to earn the role to post in that channel."
+title: "I'm unable to post in the fundamental-analysis channel on Discord. Why?"
+description: "Everyone can read #fundamental-analysis, but only members with certain roles can post there. This keeps out low-effort queries on specific stocks."
 weight: 132
 rotClass: slow-drift
 aliases:
   - "/faqs/i-cannot-send-messages-to-stocks-fundamentals-channel-on-discord.-why"
 lastReviewed: 2021-06-12
 ---
-# I'm unable to send messages to stocks-fundamentals channel on Discord. Why?
+# I'm unable to post in the fundamental-analysis channel on Discord. Why?
 
-> [!TIP]
-> **NOTE**: As of 1st April, 2021; we've opened this channel up for everyone on our Discord. It's our belief that the community now has enough guard-rails and helpful materials to fall back on, should anyone need help with discussing how to pick stocks.
-> However, depending upon the situation, we may restrict the channel again to selected members of our community.
+Everyone can read \#fundamental-analysis (earlier called \#stocks-fundamentals), but only members with one of these roles can post or reply there:
 
+* Contributors
+* Domestic Stock Investor
+* Tax Consultant
+* SEBI Registered Fee-only Advisor
 
-This channel is meant for sharing fundamental analysis on a business that you're tracking. It has a higher bar for participation, as compared to other channels here.
+## Why is it restricted?
 
-We want to weed out low effort queries on specific stock - _should I buy ITC_, _should I sell Y now that it has given me 30% return_ etc.
+This channel is meant for sharing fundamental analysis of a business that you're tracking. It has a higher bar for participation than the other channels.
 
-We expect that not everyone would be able to participate there. If you're not sure about how to go about that, read the pinned messages in that channel, to skill up. We are also working on our wiki that should give you right exposure to areas you need.
+We want to weed out low-effort queries on specific stocks - _should I buy ITC_, _should I sell Y now that it has given me 30% return_ etc.
 
-If you've a thesis for investing in a company, or not investing, for that matter - please share those in \#general-talk or \#ask-us-any-question first.
+## How do I get to post there?
 
-We evaluate these from time to time, and if your comments here on the server meet the bar, you'd be granted that role.
+If you've a thesis for investing in a company, or for not investing in it, please share it in \#general or \#ask-anything first. Both are open to everyone.
 
-This is a privilege, and you've to earn it.
+We look at these from time to time, and if your comments on the server meet the bar, you'd be granted a role that lets you post.
 
-For more information on how to analyze businesses or sectors, check our this corner of our wiki
-
+To learn how to analyze businesses and sectors, start with the [Stocks series](/stocks/) on this wiki, and read the existing posts in the channel.
