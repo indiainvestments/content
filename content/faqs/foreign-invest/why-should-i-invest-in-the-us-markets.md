@@ -3,6 +3,10 @@ title: "Why should I invest in the US markets?"
 description: "US equities give diversification and exposure to global growth in the most stable currency. Invest in US equities, if you can find a cost-effective way to do it."
 weight: 26
 rotClass: fast-rot
+aliases:
+  - "/faqs/do-i-need-to-also-invest-in-the-us-markets"
+  - "/faqs/us/why-should-i-invest-in-the-us-markets"
+  - "/faqs/why-should-i-invest-in-the-us-markets"
 lastReviewed: 2021-04-17
 ---
 # Why should I invest in the US markets?

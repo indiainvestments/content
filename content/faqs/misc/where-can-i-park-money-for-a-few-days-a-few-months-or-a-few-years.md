@@ -4,6 +4,8 @@ description: "For shorter durations, few days to few months; Overnight funds / L
 weight: 31
 math: true
 rotClass: slow-drift
+aliases:
+  - "/faqs/where-can-i-park-money-for-a-few-days-a-few-months-or-a-few-years"
 lastReviewed: 2024-05-18
 ---
 # Where can I park money for a few days, a few months, or a few years?

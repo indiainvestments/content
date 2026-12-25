@@ -3,6 +3,8 @@ title: "What is the best app for buying or trading stocks?"
 description: "Pick a discount broker you're comfortable with, as per your investment style and functionality requirements"
 weight: 22
 rotClass: fast-rot
+aliases:
+  - "/faqs/what-is-the-best-app-for-buying-or-trading-stocks"
 lastReviewed: 2021-05-24
 ---
 # What is the best app for buying or trading stocks?

@@ -3,6 +3,8 @@ title: "I’ve to invest in ELSS for 80C tax saving. Which fund(s) should I pick
 description: "Pick a fund that you like. No point having more than one ELSS fund. But know why you're investing in ELSS in the first place, because it's equity, and you should give it longer than 3 years to perform"
 weight: 9
 rotClass: fast-rot
+aliases:
+  - "/faqs/ive-to-invest-in-elss-for-80c-tax-saving.-which-fund-s-should-i-pick"
 lastReviewed: 2021-04-04
 ---
 # I’ve to invest in ELSS for 80C tax saving. Which fund\(s\) should I pick?

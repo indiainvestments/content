@@ -3,6 +3,8 @@ title: "Should I get a Demat Account to buy units in Mutual Funds?"
 description: "No! You do not need demat account / trading account, to invest in mutual funds."
 weight: 10
 rotClass: fast-rot
+aliases:
+  - "/faqs/should-i-get-a-demat-account-to-buy-units-in-mutual-funds"
 lastReviewed: 2021-05-17
 ---
 # Should I get a Demat Account to buy units in Mutual Funds?

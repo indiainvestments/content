@@ -3,6 +3,8 @@ title: "How should I invest in US equity?"
 description: "Invest in a cost-effective manner. For smaller corpus, it makes sense to invest via India-domiciled mutual funds that invest overseas, while with a larger corpus it could be cheaper to invest directly"
 weight: 27
 rotClass: fast-rot
+aliases:
+  - "/faqs/how-should-i-invest-in-us-equity"
 lastReviewed: 2021-05-17
 ---
 # How should I invest in US equity?
